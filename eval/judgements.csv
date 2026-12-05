@@ -1,0 +1,376 @@
+query,title,judge_A,judge_B
+river,Bay of Bengal,0,0
+river,Colorado River,1,1
+river,Columbia River,1,1
+river,Congo River,1,1
+river,Darling River,1,1
+river,Indus River,1,1
+river,Mackenzie River,1,1
+river,Meander,1,1
+river,Mekong,1,1
+river,Merrimack River,1,1
+river,Mississippi River,1,1
+river,Missouri River,1,1
+river,Murray River,1,1
+river,Niger River,1,1
+river,Nile,1,1
+river,Oxbow lake,1,1
+river,River,1,1
+river,River Thames,1,1
+river,Yangtze River,1,1
+river,Yellow River,1,1
+Gandhi,Directive Principles in India,0,0
+Gandhi,Henry David Thoreau,1,1
+Gandhi,India,1,1
+Gandhi,Indian independence movement,1,1
+Gandhi,Indira Gandhi,1,1
+Gandhi,Leo Tolstoy,0,1
+Gandhi,Mahatma Gandhi,1,1
+Gandhi,Muhammad Ali Jinnah,0,1
+Gandhi,Nobel Peace Prize,0,0
+Gandhi,Peace,0,1
+Gandhi,Political integration of India,0,0
+Gandhi,Rabindranath Tagore,1,1
+Gandhi,Sardar Vallabhbhai Patel,0,0
+animal,Animal,1,1
+animal,Animal law,1,1
+animal,Animal rights,1,1
+animal,Cambrian explosion,1,1
+animal,Cape Porcupine,0,1
+animal,Common Basilisk,0,1
+animal,Communication,0,0
+animal,Gerald Durrell,0,1
+animal,Herbivore,1,1
+animal,Invertebrate,1,1
+animal,List of animal welfare groups,0,0
+animal,Meat,0,1
+animal,Phoenix Zoo,0,1
+animal,Stock car (rail),0,0
+animal,U.S. Navy Marine Mammal Program,0,1
+animal,Worm,1,1
+world war,2005 Lake Tanganyika earthquake,0,0
+world war,20th century,1,1
+world war,Arab-Israeli conflict,0,1
+world war,British Empire,0,1
+world war,Civil War token,0,0
+world war,Clone Wars (Star Wars),0,0
+world war,Cold War,1,1
+world war,Imperial Japanese Navy,1,1
+world war,International law,1,1
+world war,League of Nations,1,1
+world war,Military history of France,1,1
+world war,Modern history,1,1
+world war,Peace,1,1
+world war,Peaceful coexistence,0,1
+world war,Shrine of Remembrance,1,1
+world war,"Stanley, Falkland Islands",0,0
+world war,Sun Tzu,1,1
+world war,United States,1,1
+world war,War,1,1
+world war,World War I,1,1
+english language,Bantu,0,0
+english language,Berber languages,0,0
+english language,British English,1,1
+english language,Chinese language,0,0
+english language,Computer programming,0,0
+english language,Cultural diversity,0,0
+english language,Dennis Ritchie,0,0
+english language,Dutch language,0,0
+english language,English language,1,1
+english language,Flemish (linguistics),0,0
+english language,French language,0,0
+english language,Functional programming,0,0
+english language,Imperative programming,0,0
+english language,Language,0,0
+english language,Latin,0,0
+english language,Linguistics,0,1
+english language,Portuguese language,0,0
+english language,Programming language,0,0
+english language,Russian language,0,0
+english language,Senufo languages,0,0
+english language,Spanish language,0,0
+english language,Sudanic languages,0,0
+english language,West Flemish,0,0
+english language,Wikisource,0,1
+vitamin,B vitamins,1,1
+vitamin,Beriberi,1,1
+vitamin,Cyanocobalamin,1,1
+vitamin,Folic acid,1,1
+vitamin,Linus Pauling,0,0
+vitamin,Nutrition,1,1
+vitamin,Osteomalacia,1,1
+vitamin,Paprika,0,0
+vitamin,Pernicious anemia,1,1
+vitamin,Retinol,1,1
+vitamin,Scurvy,1,1
+vitamin,Vegetable,0,0
+vitamin,Vitamin,1,1
+vitamin,Vitamin C,1,1
+vitamin,Vitamin D,1,1
+18th century,18th century,1,1
+18th century,4th century,0,0
+18th century,7th century,0,0
+18th century,8th century,0,0
+18th century,Aachen,0,0
+18th century,Andriyivskyy Descent,0,0
+18th century,Augustan literature,1,1
+18th century,Capitalism,0,1
+18th century,"Carolingian Gospel Book (British Library, MS Add. 11848)",0,0
+18th century,Dark Ages,0,0
+18th century,Despotism,0,1
+18th century,Extinct birds,0,0
+18th century,Hurricane Danny (1997),0,0
+18th century,Irish theatre,0,1
+18th century,Lindisfarne Gospels,0,0
+18th century,Mathematical analysis,0,1
+18th century,Modern history,1,0
+18th century,Music of Hungary,0,1
+18th century,Opera,0,1
+18th century,Palazzo Pitti,0,1
+18th century,Palladian architecture,1,1
+18th century,Political economy,0,1
+18th century,Sucre,0,0
+18th century,Thomas Gainsborough,1,1
+music,American popular music,1,1
+music,Atonality,1,1
+music,Folk music,1,1
+music,ITunes,0,0
+music,Jazz,1,1
+music,Medieval music,1,1
+music,Music,1,1
+music,Music of Antigua and Barbuda,0,1
+music,Music of Barbados,1,1
+music,Music of Dominica,1,1
+music,Music of Hawaii,1,1
+music,Music of Hungary,1,1
+music,Music of Italy,1,1
+music,Music of Thailand,0,0
+music,Music of the Bahamas,0,0
+music,Music of the Lesser Antilles,0,1
+music,Music of the United States,1,1
+music,Music of the trecento,1,1
+music,Popular culture,0,0
+music,Porto-Novo,0,0
+music,Reggae,1,1
+music,Rhythm and blues,1,1
+music,Salsa music,1,1
+music,The Absent-Minded Beggar,0,0
+democracy,Civil society,0,1
+democracy,Democracy,1,1
+democracy,Election,1,1
+democracy,Euston Manifesto,0,0
+democracy,Government,1,1
+democracy,History of democracy,1,1
+democracy,Liberal democracy,1,1
+democracy,Liberalism,0,1
+democracy,Oligarchy,0,1
+democracy,Politics,1,1
+democracy,Republic of the Congo,0,1
+democracy,Switzerland,1,1
+democracy,Thrasybulus,0,0
+democracy,Thucydides,0,1
+democracy,Voting,1,1
+volcano,Avacha Volcano,1,1
+volcano,Colima (volcano),1,1
+volcano,Cotopaxi,1,1
+volcano,Decade Volcanoes,1,1
+volcano,Galeras,1,1
+volcano,Koryaksky,1,1
+volcano,Mauna Loa,1,1
+volcano,Montserrat,0,1
+volcano,Mount Nyiragongo,1,1
+volcano,Mount Pinatubo,1,1
+volcano,Mount Rainier,1,1
+volcano,Mount St. Helens,1,1
+volcano,Mount Unzen,1,1
+volcano,Mount Vesuvius,1,1
+volcano,Paricutín,1,1
+volcano,Sakurajima,1,1
+volcano,Ulawun,1,1
+volcano,Volcano,1,1
+planet,16 Cygni Bb,0,1
+planet,47 Ursae Majoris c,0,1
+planet,55 Cancri,0,1
+planet,55 Cancri b,0,0
+planet,55 Cancri c,0,0
+planet,55 Cancri d,0,0
+planet,55 Cancri e,0,0
+planet,Astronomy,0,1
+planet,Definition of planet,1,1
+planet,Earth,1,1
+planet,Extrasolar planet,1,1
+planet,Gas giant,1,1
+planet,Gliese 876 c,0,1
+planet,Gliese 876 d,0,1
+planet,HD 209458 b,0,1
+planet,HD 217107 b,0,1
+planet,Mercury (planet),1,1
+planet,Mu Arae,0,1
+planet,Neptune,1,1
+planet,Planet,1,1
+planet,Planetary habitability,1,1
+planet,Solar System,1,1
+planet,Upsilon Andromedae c,0,1
+planet,Upsilon Andromedae d,0,1
+planet,Venus,1,1
+computer,Acorn Computers,1,1
+computer,Applied mathematics,0,0
+computer,BASIC,0,1
+computer,Central processing unit,1,1
+computer,Computer,1,1
+computer,Computer and video games,0,1
+computer,Computer programming,1,1
+computer,Computer science,1,1
+computer,Donald Knuth,0,1
+computer,Game,0,0
+computer,History of computing hardware,1,1
+computer,Imperative programming,0,0
+computer,Internet,0,1
+computer,Macintosh,1,1
+computer,Manufacturing,0,0
+computer,Quantum computer,1,1
+computer,Spyware,0,1
+computer,Tim Berners-Lee,0,1
+computer,Visual arts,0,0
+computer,Ward Cunningham,0,1
+computer,Xanadu House,0,1
+religion,Andrew Dickson White,0,0
+religion,Atheism,1,1
+religion,Bahá'í Faith,1,1
+religion,Chinese Rites controversy,0,1
+religion,Confucianism,1,1
+religion,Culture,0,0
+religion,Deity,1,1
+religion,Fundamental Rights in India,0,0
+religion,God,1,1
+religion,Humanism,0,1
+religion,Humanities,0,0
+religion,Max Weber,0,0
+religion,Mythology,1,1
+religion,Religion,1,1
+religion,Shinto,1,1
+religion,Taoism,1,1
+roman empire,Ancient Rome,1,1
+roman empire,Ancient history,0,1
+roman empire,Byzantine Empire,1,1
+roman empire,"Charles V, Holy Roman Emperor",0,1
+roman empire,Eastern Roman Empire,1,1
+roman empire,Franks,0,1
+roman empire,Hadrian's Wall,1,1
+roman empire,Holy Roman Empire,0,1
+roman empire,International law,0,0
+roman empire,Latin,0,0
+roman empire,Middle Ages,0,0
+roman empire,Principality,0,0
+roman empire,Roman Empire,1,1
+roman empire,Roman Greece,1,1
+roman empire,Roman villa,1,1
+roman empire,Romulus Augustus,1,1
+roman empire,Sassanid Empire,0,1
+roman empire,Western Roman Empire,1,1
+cricket,A. E. J. Collins,1,1
+cricket,Australian Open,0,0
+cricket,Bodyline,1,1
+cricket,Brian Close,1,1
+cricket,Cricket,1,1
+cricket,Donald Bradman,1,1
+cricket,Hawk-Eye,1,1
+cricket,History of the West Indian cricket team,1,1
+cricket,Indian cricket team,1,1
+cricket,List of Test cricket triple centuries,1,1
+cricket,Melbourne,0,0
+cricket,Mumbai,0,0
+cricket,Sri Lanka,0,0
+cricket,Sydney Riot of 1879,1,0
+cricket,The Ashes,1,1
+football,American football,1,1
+football,Arsenal F.C.,1,1
+football,Australian rules football,1,1
+football,Boston RFC,0,0
+football,Canadian football,1,1
+football,Celtic Park,1,1
+football,Chelsea F.C.,1,1
+football,FIFA,1,1
+football,FIFA World Cup,1,1
+football,Football,1,1
+football,Football (soccer),1,1
+football,Linnet,0,1
+football,Lomé,0,0
+football,Manchester United F.C.,1,1
+football,Marcus Allen,1,0
+football,Rugby football,1,1
+football,United Kingdom national football team,1,1
+painting,Abstract art,1,1
+painting,Art,1,1
+painting,Canaletto,1,1
+painting,Claude Monet,1,1
+painting,Fine art,1,1
+painting,History of painting,1,1
+painting,Impressionism,1,1
+painting,Jacques-Louis David,1,1
+painting,John Constable,1,1
+painting,Landscape,0,1
+painting,Mona Lisa,1,1
+painting,"National Gallery, London",0,0
+painting,Oil painting,1,1
+painting,Pablo Picasso,1,1
+painting,Painting,1,1
+painting,Paul Kane,1,1
+painting,Peter Paul Rubens,1,1
+painting,Stone Age,0,0
+painting,The Last Supper (Leonardo),1,1
+painting,Thomas Gainsborough,1,1
+painting,Visual arts,0,0
+painting,Watercolor painting,1,1
+painting,Western painting,1,1
+painting,Édouard Manet,1,1
+earthquake,1755 Lisbon earthquake,1,1
+earthquake,2004 Indian Ocean earthquake,1,1
+earthquake,2005 Kashmir earthquake,1,1
+earthquake,2005 Lake Tanganyika earthquake,1,1
+earthquake,2005 Sumatra earthquake,1,1
+earthquake,Caribbean Sea,0,0
+earthquake,Earthquake,1,1
+earthquake,July 2006 Java earthquake,1,1
+earthquake,Lake Toba,0,0
+earthquake,Lisbon,0,1
+earthquake,Natural disaster,1,1
+earthquake,"San Francisco, California",0,1
+earthquake,Sumatra,0,1
+earthquake,Tsunami,1,1
+earthquake,"Yungay, Peru",0,1
+bird,Archaeopteryx,1,1
+bird,Bald Eagle,1,1
+bird,Bird,1,1
+bird,Bird migration,1,1
+bird,Bird of prey,1,1
+bird,Blue Jay,1,1
+bird,Chicken,1,1
+bird,Dinosaur,0,0
+bird,Dodo,1,1
+bird,Elephant bird,1,1
+bird,Eurasian Bullfinch,1,1
+bird,Feather,1,1
+bird,Global spread of H5N1,0,0
+bird,Great Tit,1,1
+bird,Hawfinch,1,1
+bird,Ivory-billed Woodpecker,1,1
+bird,Peregrine Falcon,1,1
+bird,Poultry,1,1
+bird,Sparrowhawk,1,1
+bird,Whooping Crane,1,1
+bird,Yellowhammer,1,1
+electricity,Coal,1,1
+electricity,Economy of the Republic of Ireland,0,0
+electricity,Electric charge,1,1
+electricity,Electrical engineering,1,1
+electricity,Electricity,1,1
+electricity,Energy,1,1
+electricity,Geneva,0,0
+electricity,Michael Faraday,1,1
+electricity,Natural gas,1,1
+electricity,Nuclear power,1,1
+electricity,Photovoltaic array,1,1
+electricity,Three Gorges Dam,1,1
+electricity,Volt,1,1
+electricity,William Gilbert,1,1

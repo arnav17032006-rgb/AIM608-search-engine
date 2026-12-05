@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small Search Engine</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e3e0;--acc:#2f5bd3;--warn:#c2410c;--hl:#fff4d6}
+@media (prefers-color-scheme:dark){:root{--bg:#161618;--card:#1f1f22;--ink:#ececee;--mute:#9a9aa2;--line:#2e2e33;--acc:#7aa2ff;--warn:#fb923c;--hl:#3a3220}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 16px}
+h1{font-size:20px;margin:0 0 4px}p.sub{color:var(--mute);margin:0 0 16px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=search]{flex:1;min-width:220px}button{background:var(--acc);color:#fff;border:0;cursor:pointer}
+button.ghost{background:transparent;color:var(--acc);border:1px solid var(--line)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 14px}
+summary{cursor:pointer;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.col h2{font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+ol{margin:0;padding-left:22px}li{padding:6px 0;border-bottom:1px solid var(--line)}li:last-child{border:0}
+li.farm{background:var(--hl);border-radius:6px}
+.t{font-weight:600}.m{color:var(--mute);font-size:12px}.s{color:var(--mute);font-size:13px}
+.moved{font-size:12px;margin-left:6px}.up{color:#15803d}.down{color:var(--warn)}
+.status{color:var(--mute);font-size:13px;margin:6px 0 12px}.status b{color:var(--warn)}
+</style></head><body><main>
+<h1>A small search engine</h1>
+<p class="sub">4,604 Wikipedia articles (Wikispeedia). Left: text alone (BM25). Right: text combined with link analysis.</p>
+<div class="bar">
+ <input type="search" id="q" placeholder="Try: river, Gandhi, animal, 18th century" value="river">
+ <select id="method">
+  <option value="pagerank">BM25 + PageRank</option><option value="hits">BM25 + HITS authority</option>
+  <option value="indegree">BM25 + in-degree</option><option value="human">BM25 + human traffic</option>
+  <option value="trustrank">BM25 + TrustRank</option>
+ </select>
+ <label class="m">link weight w <input id="w" type="number" min="0" max="1" step="0.05" value="0.3" style="width:72px"></label>
+ <button id="go">Search</button>
+</div>
+<details><summary>Link farm</summary>
+ <div class="bar" style="margin-top:8px">
+  <input id="target" list="titles" placeholder="Target page, e.g. Blackbird" style="flex:1;min-width:200px">
+  <datalist id="titles"></datalist>
+  <label class="m">farm pages <input id="k" type="number" min="0" step="1" value="50" style="width:90px"></label>
+  <label class="m"><input id="back" type="checkbox" checked> target links back</label>
+  <button id="farm">Add farm</button><button class="ghost" id="clear">Remove</button>
+ </div>
+ <div class="m">Farm pages have no text, so they never show up themselves. They only push their links at the target. Try query "bird", target "Blackbird", 5 pages.</div>
+</details>
+<div class="status" id="status"></div>
+<div class="cols"><div class="col"><h2>Text alone · BM25</h2><ol id="left"></ol></div>
+<div class="col"><h2 id="rh">Text + links</h2><ol id="right"></ol></div></div>
+</main><script>
+const $=id=>document.getElementById(id);
+fetch('/titles').then(r=>r.json()).then(ts=>{$('titles').innerHTML=ts.map(t=>`<option value="${t.replace(/"/g,'&quot;')}">`).join('')});
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+async function search(){
+ const q=$('q').value.trim(); if(!q) return;
+ const m=$('method'); const r=await (await fetch(`/search?q=${encodeURIComponent(q)}&method=${m.value}&w=${$('w').value}`)).json();
+ $('rh').textContent='Text + links · '+m.options[m.selectedIndex].text.replace('BM25 + ','');
+ const leftRank={}; r.left.forEach((x,i)=>leftRank[x.id]=i+1);
+ const item=(x,i,cmp)=>{let mv='';if(cmp){const L=leftRank[x.id];mv=L?(L>i+1?`<span class="moved up">▲${L-i-1}</span>`:L<i+1?`<span class="moved down">▼${i+1-L}</span>`:''):'<span class="moved up">new</span>'}
+  return `<li class="${x.title===r.farm.target?'farm':''}"><span class="t">${esc(x.title)}</span>${mv}<div class="m">score ${x.score} · PageRank ${(x.pagerank*1e4).toFixed(2)}e-4 · in-degree ${x.indegree}</div><div class="s">${esc(x.snippet)}</div></li>`};
+ $('left').innerHTML=r.left.map((x,i)=>item(x,i,false)).join('');
+ $('right').innerHTML=r.right.map((x,i)=>item(x,i,true)).join('');
+ let s=`${r.matching} pages contain a query word.`;
+ if(r.farm.target) s+=` <b>Farm of ${r.farm.size} pages → “${esc(r.farm.target)}”</b>: rank by text ${r.farm.rank_text??'>100'}, with links ${r.farm.rank_links??(m.value==='trustrank'?'see list':'>100')}.`;
+ $('status').innerHTML=s;
+}
+$('go').onclick=search;$('q').onkeydown=e=>{if(e.key==='Enter')search()};$('method').onchange=search;$('w').onchange=search;
+$('farm').onclick=async()=>{$('status').textContent='Recomputing PageRank and HITS…';await fetch(`/farm?target=${encodeURIComponent($('target').value)}&k=${$('k').value}&back=${$('back').checked?1:0}`);search()};
+$('clear').onclick=async()=>{await fetch('/farm?k=0');search()};
+search();
+</script></body></html>
